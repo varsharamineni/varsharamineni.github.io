@@ -569,6 +569,7 @@ content="Selected projects and research by Varsha Ramineni."
 
     const username = "varsharamineni";
     const portfolioRepo = "varsharamineni.github.io";
+    const BoundingRepo = "https://varsharamineni.github.io/fairness-incomplete-data/";
 
 
     async function loadProjects() {
@@ -605,7 +606,8 @@ content="Selected projects and research by Varsha Ramineni."
         const projects = repos.filter(repo =>
           !repo.fork &&
           repo.has_pages === true &&
-          repo.name !== portfolioRepo
+          repo.name !== portfolioRepo &&
+          repo.name !== BoundingRepo
         );
 
 
