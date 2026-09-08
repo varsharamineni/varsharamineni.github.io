@@ -603,11 +603,12 @@ content="Selected projects and research by Varsha Ramineni."
          * 3. Repositories other than this portfolio
          */
 
-        const projects = repos.filter(repo =>
-          !repo.fork &&
-          repo.has_pages === true &&
-          repo.name !== portfolioRepo &&
-          repo.name !== BoundingRepo
+        const projects = repos.filter(
+          ({ fork, has_pages, name }) =>
+            !fork &&
+            has_pages &&
+            name !== portfolioRepo &&
+            name !== BoundingRepo
         );
 
 
