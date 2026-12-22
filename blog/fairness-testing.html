@@ -120,11 +120,14 @@
     .pair .callout { margin: 0; padding: 22px; text-align: center; }
     .pair p { margin: 0; }
 
-    .papers { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 24px 0; }
-    .papers p { margin-bottom: 10px; }
-    .papers ul { margin: 0; }
-    .papers a { font-weight: 500; }
-    .papers li:last-child { margin-bottom: 0; }
+
+    .papers { background: #fff; border: 1px solid var(--rule); border-left: 5px solid var(--ink); border-radius: 14px; padding: 26px 30px; margin: 36px 0; }
+    .papers p { margin: 0 0 6px; font-family: var(--head); font-size: 20px; font-weight: 600; color: var(--ink); }
+    .papers a { display: block; padding: 16px 0; border-top: 1px solid var(--rule); font-weight: 500; line-height: 1.45; text-decoration: none; }
+    .papers p + a { border-top: 0; }
+    .papers a:last-child { padding-bottom: 0; }
+    .papers a:hover .t, .papers a:focus-visible .t { text-decoration: underline; }
+    .papers small { display: block; font-size: 14px; font-weight: 400; color: #666; }
 
     .refs { font-size: 14px; color: #666; }
     .refs strong { color: #666; }
@@ -261,12 +264,14 @@
     </ol>
     <figure><img src="fairness-testing/framework.png" alt="Framework for testing fairness from separate datasets" onerror="this.parentNode.hidden = true"></figure>
 
-    <p>Our work in this area:</p>
-      <ul>
-        <li><a href="https://arxiv.org/abs/2507.18561" target="_blank" rel="noopener">Beyond Internal Data: Constructing Complete Datasets for Fairness Testing</a> (2024)</li>
-        <li><a href="https://arxiv.org/abs/2508.13040" target="_blank" rel="noopener">Beyond Internal Data: Bounding and Estimating Fairness from Incomplete Data</a> (2025)</li>
-      </ul>
+
+    <div class="papers">
+      <p>Our work in this area</p>
+      <a href="https://arxiv.org/abs/2507.18561" target="_blank" rel="noopener"><small>2024</small><span class="t">Beyond Internal Data: Constructing Complete Datasets for Fairness Testing</span></a>
+      <a href="https://arxiv.org/abs/2508.13040" target="_blank" rel="noopener"><small>2025</small><span class="t">Beyond Internal Data: Bounding and Estimating Fairness from Incomplete Data</span></a>
     </div>
+
+    <figure><img src="fairness-testing/framework.png" alt="Framework for testing fairness from separate datasets" onerror="this.parentNode.hidden = true"></figure>
 
 
   <footer>
