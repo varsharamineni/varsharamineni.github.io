@@ -44,8 +44,22 @@
         linear-gradient(155deg, rgba(255,255,255,.55) 0 18%, transparent 18% 40%, rgba(255,255,255,.35) 40% 52%, transparent 52%),
         linear-gradient(200deg, transparent 0 60%, rgba(0,0,0,.025) 60% 78%, transparent 78%),
         var(--hero);
-      padding: 120px 0 110px;
+      padding: 150px 0 110px;
     }
+
+    .nav {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 32px 48px;
+      font-family: var(--head);
+      font-size: 19px;
+      line-height: 1.4;
+    }
+    .nav a { text-decoration: none; border-bottom: 1.5px solid transparent; }
+    .nav a:hover, .nav a:focus-visible { border-bottom-color: var(--ink); }
 
     .hero h1 {
       margin: 0 auto;
@@ -129,7 +143,8 @@
     footer a { color: var(--ink); }
 
     @media (max-width: 760px) {
-      .hero { padding: 64px 0 80px; }
+      .nav { padding: 22px 24px; font-size: 16px; }
+      .hero { padding: 96px 0 80px; }
       .hero h1 { font-size: 46px; }
       .hero p { font-size: 17px; }
       .wave { height: 40px; }
@@ -158,7 +173,7 @@
         url: "https://varsharamineni.github.io/BiasTrace/",
         date: "2026",
         where: "EACL 2027",
-        summary: "An annotation scheme for reasoning behaviours in chain-of-thought traces, and what it shows: behaviours like overthinking predict biased answers better than explicitly stereotypical language."
+        summary: "We show that seemingly neutral reasoning behaviours exhibited by LLMs (e.g. overthinking) can strongly predict whether models will reach a biased conclusion, more so than using explicitly stereotypical language in reasoning steps. We further show that these signals can be leveraged to improve bias evaluation and for inference-time bias mitigation."
       },
       // {
       //   kind: "Writing",
@@ -172,8 +187,13 @@
   </script>
 
   <header class="hero">
+    <nav class="nav">
+      <a href="https://www.varsharamineni.com/">← varsharamineni.com</a>
+      <a href="https://github.com/varsharamineni" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+
     <h1>Writing &amp; projects</h1>
-    <p>Project write-ups, papers and posts.</p>
+    <p>Project write-ups, and some random posts.</p>
 
     <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true">
       <path d="M0 18 C 360 -4, 900 -4, 1440 36 L1440 70 L0 70 Z" fill="#f5f5f5"/>
@@ -186,7 +206,7 @@
   </main>
 
   <footer>
-    Varsha Ramineni · <a href="https://www.varsharamineni.com/">varsharamineni.com</a>
+    Varsha Ramineni · <a href="mailto:varsha.ramineni.23@ucl.ac.uk">varsha.ramineni.23@ucl.ac.uk</a>
   </footer>
 
   <script>
